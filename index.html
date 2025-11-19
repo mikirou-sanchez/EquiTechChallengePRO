@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EquiTech Challenge PRO</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="chromeos-shell">
+    <header class="topbar">
+      <div class="left">
+        <div class="logo">+EquiTech</div>
+        <div class="title">EquiTech Challenge PRO</div>
+      </div>
+      <div class="right">
+        <div class="chip">ChromeOS 142 • Prototype</div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="card">
+        <div class="card-header">
+          <h1 id="screen-title">Welcome</h1>
+          <p id="screen-sub">Use technology and democracy to reduce discrimination.</p>
+        </div>
+
+        <div class="card-body">
+          <div id="intro-screen" class="panel">
+            <p>You have <strong id="lives-intro">3</strong> lives. Answer carefully!</p>
+            <button id="startBtn" class="btn primary">Start Game</button>
+          </div>
+
+          <div id="game-screen" class="panel hidden">
+            <div class="status-row">
+              <div class="status">Score: <span id="score">0</span></div>
+              <div class="status">Lives: <span id="lives">3</span></div>
+            </div>
+
+            <div class="question-area">
+              <h2 id="question-number">Question 1</h2>
+              <p id="question-text">How can technology help reduce discrimination?</p>
+              <div class="choices">
+                <button class="btn choice" data-choice="A">A) Sharing hate messages</button>
+                <button class="btn choice" data-choice="B">B) Reporting discriminatory behavior through an app</button>
+              </div>
+            </div>
+
+            <div id="feedback" class="feedback"></div>
+            <div class="controls">
+              <button id="nextBtn" class="btn" disabled>Next</button>
+              <button id="resetBtn" class="btn ghost">Reset</button>
+            </div>
+          </div>
+
+          <div id="end-screen" class="panel hidden">
+            <h2 id="end-title">Game Over</h2>
+            <p id="end-text">Your final score is <strong id="final-score">0</strong>.</p>
+            <button id="playAgain" class="btn primary">Play Again</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="info-card">
+        <h3>How it works</h3>
+        <ul>
+          <li>5 questions focused on technology, democracy & discrimination</li>
+          <li>3 lives. Lose all and the game ends.</li>
+          <li>Answer correctly to gain +1 score</li>
+        </ul>
+        <h4>Questions</h4>
+        <ol id="q-list">
+        </ol>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <small>Prototype • Designed by Jerónimo Sanchez</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
